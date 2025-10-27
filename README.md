@@ -264,6 +264,11 @@ sudo modprobe 88x2bu
 
 This configuration guide is provided as-is. The driver itself is licensed under GPL by Realtek Semiconductor Corp.
 
+## Authors
+
+- **Fidel Aquino** - Initial work and configuration
+- **GitHub Copilot** - Documentation and automation scripts
+
 ## Contributing
 
 Feel free to submit issues or pull requests with improvements, additional device IDs, or distro-specific instructions.
